@@ -1,0 +1,117 @@
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #AFDDE5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+    font-weight: 500;
+    background-color: #0FA4AF;
+    text-align: center;
+    padding: 1em;
+}
+
+/* Navigation Anchor tag */
+nav a {
+    color: black;
+    margin: 0 1em;
+    text-decoration: none;
+    transition: 1s ease;
+}
+
+/* Navigation Anchor Hover Effect */
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* Image */
+img {
+    border-radius: 50%;
+    border: 3px solid #ccc;
+    max-width: 150px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+img:hover{
+    transform: scale(1.6);
+}
+
+/* Section */
+section {
+    padding: 2em;
+    margin: 1em auto;
+    max-width: 800px;
+    border: 1px solid #ddd;
+    background-color: #F1F1F2;
+    border-radius: 8px;
+}
+
+/* Headings */
+h1,
+h2 {
+    margin-bottom: 1em;
+}
+
+/* Un-odered list */
+ul {
+    margin-left: 2em;
+}
+
+/* List */
+li {
+    margin-bottom: 1em;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.5;
+    margin-bottom: 1em;
+}
+
+/* Form input and textarea  */
+form input,
+textarea {
+    padding: 0.5em;
+    margin-bottom: 0.5em;
+    cursor: pointer;
+}
+
+/* Form Button */
+button {
+    margin-top: 0.5em;
+    padding: 0.5em 1em;
+    border: none;
+    border-radius: 4px;
+    background-color: rgb(14, 212, 206);
+    color: white;
+    cursor: pointer;
+    transition: 3s ease;
+}
+
+/* Button Hover Effect */
+button:hover {
+    color: black;
+}
+
+/* Footer */
+.foot {
+    text-align: center;
+    padding: 20px;
+    background-color: #0FA4AF;
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0px;
+}
+
+footer a:hover {
+    color: #ffcc00;
+    text-decoration: underline;
+}
